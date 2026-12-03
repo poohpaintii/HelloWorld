@@ -1,0 +1,10 @@
+.env
+backend/storage/*.db
+backend/storage/token.json
+backend/storage/client_secret.json
+backend/storage/wardrobe/**/*.png
+backend/storage/wardrobe/**/*.jpg
+backend/storage/wardrobe/**/*.jpeg
+backend/storage/wardrobe/**/*.webp
+__pycache__/
+.venv/
