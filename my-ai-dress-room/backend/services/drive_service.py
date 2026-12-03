@@ -36,6 +36,8 @@ def list_images(folder: str) -> list[dict]:
         files = svc.files().list(q=q, fields="files(id,name)", pageSize=200).execute().get("files", [])
         return [{"id": f"drive:{f['id']}", "name": f["name"]} for f in files]
     d = config.LOCAL_WARDROBE / folder
+    if not d.exists():
+        d.mkdir(parents=True, exist_ok=True)
     return [{"id": f"local:{folder}/{p.name}", "name": p.name}
             for p in sorted(d.iterdir()) if p.suffix.lower() in IMG_EXT]
 

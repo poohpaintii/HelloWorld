@@ -22,6 +22,9 @@ export default function Home() {
       const next = { ...s, [cat]: s[cat] === id ? undefined : id };
       if (next[cat] && cat === "pants") delete next.skirts;
       if (next[cat] && cat === "skirts") delete next.pants;
+      // A dress replaces top + bottom, and vice versa.
+      if (next[cat] && cat === "dresses") { delete next.tops; delete next.pants; delete next.skirts; }
+      if (next[cat] && ["tops", "pants", "skirts"].includes(cat)) delete next.dresses;
       return next;
     });
   };

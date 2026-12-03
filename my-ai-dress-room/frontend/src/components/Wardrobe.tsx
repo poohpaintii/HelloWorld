@@ -10,7 +10,7 @@ type Props = {
 
 export default function Wardrobe({ wardrobe, selected, onToggle }: Props) {
   const cats = Object.keys(CATEGORY_LABELS) as Category[];
-  const [tab, setTab] = useState<Category>("tops");
+  const [tab, setTab] = useState<Category>("dresses");
   const items = wardrobe.categories[tab] ?? [];
 
   return (

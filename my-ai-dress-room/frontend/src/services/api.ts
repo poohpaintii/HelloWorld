@@ -1,7 +1,7 @@
 export const API = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
 
 export type Item = { id: string; name: string };
-export type Category = "tops" | "pants" | "skirts" | "shoes" | "bags" | "accessories";
+export type Category = "dresses" | "tops" | "pants" | "skirts" | "shoes" | "bags" | "accessories";
 export type Wardrobe = {
   source: "drive" | "local";
   models: Item[];
@@ -9,7 +9,7 @@ export type Wardrobe = {
 };
 
 export const CATEGORY_LABELS: Record<Category, string> = {
-  tops: "เสื้อ", pants: "กางเกง", skirts: "กระโปรง",
+  dresses: "เดรส", tops: "เสื้อ", pants: "กางเกง", skirts: "กระโปรง",
   shoes: "รองเท้า", bags: "กระเป๋า", accessories: "เครื่องประดับ",
 };
 
